@@ -25,6 +25,7 @@ return [
         ['Alarm kurma', 'Hafta içi, her gün ya da bir kez, seçim senin', 'Alarmı düzenleme ekranı: kaydırmalı saat seçici, tekrar günleri ve kod tarama, matematik, sallama, kod yazma uyanma görevleri'],
         ['Arka planlar', 'Çalan alarmın arkasına bir fotoğraf koy', 'Arka plan galerisi: seçili deniz fotoğrafı ve diğer fotoğraflar'],
         ['Sesler', '15 hazır ses veya kendi müziğin', 'Ses listesi: Acoustic seçili, altında diğer hazır sesler ve Tonlarım düğmesi'],
+        ['İlk kurulum', 'Uyanma saatini seç, bir uyanma görevini dene', 'İlk açılış kurulumu: Bir uyanma görevi seç ekranı, matematik sorusu, Matematik, Salla ve Kod yaz seçenekleri'],
     ],
 
     'settings_title' => 'Ayarlar',

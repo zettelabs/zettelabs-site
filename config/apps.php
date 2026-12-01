@@ -117,6 +117,7 @@ return [
             'Uyanma kontrolü: cevap yoksa alarm yeniden çalar',
             'Erteleme sınırı: 1, 2, 3 ya da sınırsız',
             'Saniyeler içinde alarm: saati kaydır, günleri seç, bitti',
+            'İlk açılışta kısa bir kurulum: uyanma saatini seç, bir uyanma görevini dene, izinleri ver; ilk alarmın hazır',
             'Tam zamanlı alarm: kurduğun dakikada çalar',
             'Telefonu yeniden başlatınca alarmlar kendiliğinden geri gelir',
             'Hesap ya da üyelik gerekmez',
@@ -125,7 +126,7 @@ return [
         'play_store' => 'https://play.google.com/store/apps/details?id=com.alarm.simple.clock',
         'privacy_url' => 'https://simple-alarm-79b72.web.app/privacy-policy',
         'icon' => 'icon-simple-alarm.webp?v=2',
-        'screenshots' => ['shot-simple-alarm-1.webp', 'shot-simple-alarm-2.webp', 'shot-simple-alarm-3.webp', 'shot-simple-alarm-4.webp', 'shot-simple-alarm-5.webp'],
+        'screenshots' => ['shot-simple-alarm-1.webp', 'shot-simple-alarm-2.webp', 'shot-simple-alarm-3.webp', 'shot-simple-alarm-4.webp', 'shot-simple-alarm-5.webp', 'shot-simple-alarm-6.webp'],
     ],
 
     'offlinescanner' => [

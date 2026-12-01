@@ -648,5 +648,6 @@
     "Orijinal korunur, kopyalar tek dokunuşla gider.": "The original stays protected; the copies go in one tap.",
     "Depolama dökümü 3 aydan eski ekran görüntülerini ve 100 MB üstü videoları bulur; birkaç dokunuşla yer aç.": "Storage breakdown finds screenshots older than 3 months and videos over 100 MB; free up space in a few taps.",
     "Bitti ekranı açılan yeri gösterir, sıradaki temizliği önerir: benzer fotoğraflar, eski ekran görüntüleri, büyük videolar": "The Done screen shows the space you got back and suggests what to clean next: similar photos, old screenshots, large videos",
-    "Kaydırarak temizle: silmek için sola, tutmak için sağa kaydır; son seçimi geri al; silmeden önce telefonun onayı istenir": "Swipe to clean: left to delete, right to keep, undo your last choice; your phone asks you to confirm before deleting"
+    "Kaydırarak temizle: silmek için sola, tutmak için sağa kaydır; son seçimi geri al; silmeden önce telefonun onayı istenir": "Swipe to clean: left to delete, right to keep, undo your last choice; your phone asks you to confirm before deleting",
+    "İlk açılışta kısa bir kurulum: uyanma saatini seç, bir uyanma görevini dene, izinleri ver; ilk alarmın hazır": "First launch: a short setup lets you pick your wake time, try a wake-up mission and allow permissions, so your first alarm is ready"
 }

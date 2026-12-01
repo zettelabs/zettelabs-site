@@ -25,6 +25,7 @@ return [
         ['Setting an alarm', 'Weekdays, every day or once, it is up to you', 'Edit alarm screen: scrolling time wheel, repeat days and the scan code, math, shake and type code wake-up tasks'],
         ['Backgrounds', 'Choose a background for the alarm screen', 'Background gallery: a selected sea photograph among other photographs'],
         ['Sounds', '15 built-in tones or your own music', 'Sound list: Acoustic selected, the other built-in tones below and a My Tones button'],
+        ['First setup', 'Pick your wake time and try a wake-up mission', 'First-launch setup: the Pick a wake-up mission screen with a math problem and Math, Shake and Type code options'],
     ],
 
     'settings_title' => 'Settings',
