@@ -50,7 +50,8 @@
         'Countdown Widget ücretli mi?' => 'Hayır, ücretsizdir. Uygulamaya geri döndüğünde reklam görürsün; ek renkleri ve fotoğraf arka planını açmak için izlemeyi seçebileceğin isteğe bağlı reklamlar da var. Widget\'ta asla reklam yoktur. Tek seferlik Pro satın alımı tüm reklamları kaldırır.',
         'Widget\'ı nasıl eklerim?' => '+ düğmesine dokun, şablon seç ya da sıfırdan başla; tarihi ve rengi seç. Sonra ana ekrana uzun bas, Countdown Widget\'ı ekle ve sayacını seç.',
         'Tarih geçince ne olur?' => 'Sayaç durmaz: o günden itibaren kaç gün geçtiğini sayar. "Her yıl tekrar" açıksa bir sonraki yıla geçer.',
-        'Hatırlatmalar ne zaman gelir?' => '100, 30, 7 ve 1 gün kala ve o gün. "Kaç gün oldu" sayaçlarında 7, 30 ve 100. günde ve her yıl dönümünde.',
+        'Hatırlatmalar ne zaman gelir?' => '100, 30, 7 ve 1 gün kala ve o gün. "Kaç gün oldu" sayaçlarında 7, 30, 100 ve 365. günde. Pro ile tarihten istediğin kadar gün önce ek bir hatırlatma da kurabilirsin.',
+        'Pro neler açar?' => 'Widget stilleri (Cam, Duvar kağıdı ve Neon; Klasik ücretsiz kalır), widget\'ta yüzde olarak ilerleme, tarihten belirli gün önce ek hatırlatma ve sıradaki 3 sayacını gösteren widget. Bir reklam izleyerek 24 saatliğine dene ya da tek seferlik Pro satın alımıyla kalıcı olarak aç.',
         'Kaç sayaç ekleyebilirim?' => 'Sınırsız. Her sayacın kendi rengi ve hatırlatma ayarı olur.',
         'Fotoğraf arka planı nasıl açılır?' => 'Renk seçiminde ► işaretli bir seçeneğe dokun ve bir reklam izle; o renk ya da fotoğraf arka planı kalıcı olarak açılır.',
         'Hesap açmam gerekiyor mu?' => 'Hayır. Hesap açmak ya da üye olmak yok; uygulama internetsiz çalışır ve sayaçların yalnızca cihazında kalır.',
@@ -471,7 +472,7 @@
                 <div class="mt-16 lg:mt-[50vh]" data-reveal>
                     <p class="text-2xl font-semibold leading-tight">{{ __('Altı renk, hepsi ücretsiz.') }}</p>
                     <p class="mt-3 max-w-[44ch] text-[17px] leading-relaxed">{{ __('Dört renk daha ve fotoğraf arka planı, bir reklam izleyince kalıcı olarak açılır.') }}</p>
-                    <p class="mt-3 max-w-[44ch] text-[17px] leading-relaxed">{{ __('Tek seferlik Pro satın alımı tüm reklamları kaldırır; tüm renkler ve fotoğraf arka planı reklam izlemeden açılır.') }}</p>
+                    <p class="mt-3 max-w-[44ch] text-[17px] leading-relaxed">{{ __('Tek seferlik Pro satın alımı tüm reklamları kaldırır ve tüm Pro özellikleri kalıcı olarak açar; tüm renkler ve fotoğraf arka planı da reklam izlemeden açılır. Daha önce aldıysan "Satın alımı geri yükle" ile geri gelir.') }}</p>
                     <fieldset class="mt-5 flex flex-wrap gap-4">
                         <legend class="sr-only">{{ __('Widget rengi') }}</legend>
                         @foreach ($themes as $key => $theme)
@@ -505,21 +506,16 @@
         <div class="mx-auto w-full max-w-6xl px-6">
             <h2 class="cw-h2 font-bold">{{ __('Uygulamanın içi') }}</h2>
             <div class="mt-12 grid grid-cols-2 gap-3 lg:grid-cols-4 lg:gap-4">
-                @foreach ($tr ? [
-                    1 => 'Countdown Widget liste ekranı: düğün 212, yaz tatili 233, doğum günü 94 gün kaldı',
-                    2 => 'Countdown Widget düzenleme ekranı: ad, tarih, her yıl tekrar, hatırlatma ve renk seçimi',
-                    3 => 'Ana ekranda üç widget: kaç gün önce, kaç gün kaldı',
-                    4 => 'Resim olarak paylaşılan bir sayaç: 94 gün kaldı',
-                ] : [
-                    1 => 'Countdown Widget opening screen with the app icon',
-                    2 => 'Countdown Widget list: wedding 212, summer vacation 233, birthday 94 days left',
-                    3 => 'Three widgets on the home screen: days ago, days left',
-                    4 => 'A countdown shared as a picture: 94 days left',
+                @foreach ([
+                    1 => 'Şablon galerisi: Noel kartında Ana ekrana ekle düğmesi, altında yılbaşı, düğün, tatil ve doğum günü',
+                    2 => 'Sayaç listesi: sıradaki Noel 20, emeklilik 94, düğün 212, tatil 233 gün kaldı',
+                    3 => 'Widget stilleri: Klasik, Cam, Duvar kağıdı ve Neon',
+                    4 => 'Resim olarak paylaşılan bir sayaç: düğüne 212 gün kaldı',
                 ] as $n => $alt)
                     <img src="{{ $screen($n) }}" alt="{{ __($alt) }}" width="364" height="624" loading="lazy" class="w-full rounded-[22px]" data-reveal>
                 @endforeach
             </div>
-            <p class="mt-8 max-w-[60ch] text-[17px] leading-relaxed">{{ __('Liste, düzenleme, ana ekran ve paylaşım. Hesap yok, internet gerekmez; sayaçların telefonunda kalır.') }}</p>
+            <p class="mt-8 max-w-[60ch] text-[17px] leading-relaxed">{{ __('Şablonlar, liste, widget stilleri ve paylaşım. Hesap yok, internet gerekmez; sayaçların telefonunda kalır.') }}</p>
         </div>
     </section>
 
