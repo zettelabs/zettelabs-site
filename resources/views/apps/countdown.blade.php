@@ -456,7 +456,7 @@
 
                 <div class="mt-16 lg:mt-[40vh]" data-reveal>
                     <p class="text-2xl font-semibold leading-tight">{{ __('Şablon seç, tarihi gir.') }}</p>
-                    <p class="mt-3 max-w-[44ch] text-[17px] leading-relaxed">{{ __('On hazır şablon var: düğün, tatil, doğum günü, bebek, terhis, yıl dönümü, emeklilik, yılbaşı, Noel ve "kaç gün oldu". Ya da sıfırdan başla.') }}</p>
+                    <p class="mt-3 max-w-[44ch] text-[17px] leading-relaxed">{{ __('Fotoğraflı şablonlar: düğün, tatil, doğum günü, bebek, terhis, yıl dönümü, emeklilik ve "kaç gün oldu"; en üstte Noel ve yılbaşı kartı. Ya da sıfırdan başla.') }}</p>
                     <fieldset class="mt-5 flex flex-wrap gap-2">
                         <legend class="sr-only">{{ __('Şablon') }}</legend>
                         @foreach ($templates as $key => $t)

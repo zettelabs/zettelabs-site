@@ -186,6 +186,7 @@ return [
             'Önce dene: bir reklam izleyerek Pro özellikleri 24 saatliğine aç, istediğin kadar tekrarla',
             'Tek seferlik Pro satın alımı tüm reklamları kaldırır ve tüm Pro özellikleri kalıcı olarak açar; tüm renkler ve fotoğraf arka planı da reklam izlemeden açılır. Daha önce aldıysan "Satın alımı geri yükle" ile geri gelir.',
             'Her sayacı resim olarak paylaş',
+            'Ücretsiz: uygulamaya geri döndüğünde reklam görürsün, ek renkler için isteğe bağlı reklamlar var; widget\'ta asla reklam yok',
             'Hesap açmak ya da üye olmak yok. İnternetsiz çalışır, sayaçların cihazında kalır.',
         ],
         'play_store' => 'https://play.google.com/store/apps/details?id=countdown.widget.days.event.timer',
