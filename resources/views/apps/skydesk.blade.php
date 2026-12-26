@@ -41,10 +41,10 @@
     $screen = fn (int $n) => asset(str_replace('shot-skydesk-', 'screen-skydesk-', $app['screenshots'][$n - 1]));
 
     $sheets = [
-        ['name' => 'Harita ve geri sayım', 'text' => 'Uçağın dünya haritasında ilerler. Büyük geri sayım, uçtuğun ve kalan kilometre tek ekranda.', 'shot' => 1, 'focus' => '50% 40%', 'alt' => 'Skydesk uçuş ekranı: IST–CDG rotası haritada, inişe kalan 0:51:20'],
-        ['name' => 'Kabin', 'text' => 'Ekran kapalıyken de uçar; bildirimde geri sayım görünür. İstersen yumuşak kabin uğultusu dikkat dağıtan sesleri örter ve Rahatsız Etme uçuş boyunca açık kalır.', 'video' => true],
-        ['name' => 'İniş', 'text' => 'Uçak inince seans biter: süre uçuş defterine yazılır, pasaportuna şehrin damgası vurulur. İnişini paylaşabilirsin.', 'shot' => 3, 'focus' => '50% 0%', 'alt' => 'Skydesk iniş ekranı: Varış Paris, 1 sa 23 dk odak süresi, rozetler'],
-        ['name' => 'Pasaport', 'text' => 'Uçuş, saat ve kilometre toplamları, bu haftanın odak grafiği, günlük seri ve indiğin her şehrin damgası.', 'shot' => 4, 'focus' => '50% 100%', 'alt' => 'Skydesk pasaport ekranı: 9 uçuş, 9 ülke, 7 gün seri, şehir damgaları'],
+        ['name' => 'Harita ve geri sayım', 'text' => 'Uçağın dünya haritasında ilerler. Büyük geri sayım, uçtuğun ve kalan kilometre tek ekranda. İstersen uçak penceresinden bak; destekleyen telefonlarda uçuşu dışarıdan 3D izle.', 'shot' => 1, 'height' => 1001, 'focus' => '50% 40%', 'alt' => 'Skydesk uçuş ekranı: IST–CDG rotası haritada, inişe kalan 1:48:53'],
+        ['name' => 'Kabin', 'text' => 'Ekran kapalıyken de uçar; bildirimde geri sayım görünür. İstersen yumuşak kabin uğultusu dikkat dağıtan sesleri örter ve Rahatsız Etme uçuş boyunca açık kalır. Kabin sesi ve uygulama açıkken istersen yarı yolda ve inişe 5 dakika kala bir zil çalar, telefon kısaca titrer.', 'video' => true],
+        ['name' => 'İniş', 'text' => 'Uçak inince seans biter: süre seyir defterine yazılır, pasaportuna şehrin damgası vurulur. İnişini biniş kartı görseli olarak paylaşabilirsin. Destekleyen telefonlarda kalkış ve iniş, günün saatine göre aydınlanan 3D sahnelerdir.', 'shot' => 4, 'height' => 970, 'focus' => '50% 0%', 'alt' => 'Skydesk iniş ekranı: 3D uçak pistte, Varış Istanbul, 25 dk odak süresi, şehir damgası'],
+        ['name' => 'Pasaport', 'text' => 'Uçtuğun yerlerin haritası, indiğin her şehrin damgası, bu haftanın odak grafiği ve günlük seri. Süreni ders, iş, okuma ve tasarım olarak da görürsün.', 'shot' => 5, 'height' => 1084, 'focus' => '50% 0%', 'alt' => 'Skydesk pasaport ekranı: uçuş haritası, 12 uçuş, 9 ülke, 10 gün seri, şehir damgaları'],
     ];
 
     $faq = [
@@ -52,8 +52,8 @@
         'Ekranı kapatırsam sayaç durur mu?' => 'Hayır. Ekran kapalıyken de çalışmaya devam eder ve bildirimde geri sayım görünür. Uygulamayı kapatsan bile uçuş zamanında iner.',
         'İnternet gerekiyor mu? Verilerim nerede?' => 'Hayır, her şey çevrimdışı çalışır. Hesap ve kayıt yoktur; uçuşların, damgaların ve serin yalnızca cihazında kalır.',
         'Uçuş süresi nasıl hesaplanıyor?' => 'İki havalimanı arasındaki büyük daire mesafesi 800 km/sa seyir hızına bölünür, 10 dakika taksi eklenir ve 5 dakikaya yuvarlanır. En kısa uçuş 15, en uzun 180 dakikadır.',
-        'Rotayı sevmedim, süreyi kendim seçebilir miyim?' => 'Evet. 25, 50 ve 90 dakikalık hazır süreler var; Özel ile 15–180 dakika arasında istediğin süreyi kaydırıcıdan seçersin.',
-        'Uçuşu yarıda kesersem ne olur?' => 'Uçuş iptal olur, damga ve süre işlenmez. Serin yalnızca o gün hiç inmezsen bozulur.',
+        'Rotayı sevmedim, süreyi kendim seçebilir miyim?' => 'Evet, uygulama süreyle başlar: 25, 45 veya 60 dakika ya da süre çubuğunda 15–180 dakika arası. Harita yaklaşık o süre uzaklıktaki şehirleri gösterir; rotayı değiştirsen de seçtiğin süre kalır.',
+        'Uçuşu yarıda kesersem ne olur?' => 'En az 10 dakika uçtuysan yakındaki bir havalimanına inersin; uçtuğun dakikalar seyir defterine, serine ve damgalarına sayılır. Daha erken bitirirsen uçuş iptal olur ve kaydedilmez.',
         'Kabin sesi nedir?' => 'Kahverengi gürültüden üretilen yumuşak bir uğultu; kulaklıkla ya da hoparlörden dikkat dağıtan sesleri örter. İstersen açarsın.',
         'Hangi telefonlarda çalışır?' => 'Android 7.0 ve üzeri. Rahatsız Etme için sistem izni istenir; vermezsen uçuş yine kalkar.',
     ];
@@ -301,7 +301,7 @@
                     <span class="sd-line"><span>{{ __('Her seans') }}</span></span>
                     <span class="sd-line"><span>{{ __('bir uçuş.') }}</span></span>
                 </h1>
-                <p class="sd-after mt-6 max-w-[40ch] text-[17px] leading-relaxed" style="--i: 1">{{ __('Skydesk çevrimdışı bir odak zamanlayıcı. Rotanı seç, uçağa bin; uçak inene kadar odakta kal. Rotanın uçuş süresi seansın olur.') }}</p>
+                <p class="sd-after mt-6 max-w-[40ch] text-[17px] leading-relaxed" style="--i: 1">{{ __('Skydesk çevrimdışı bir odak zamanlayıcı. Süreni seç, harita o kadar uzaktaki şehirleri göstersin; uçağa bin ve uçak inene kadar odakta kal. İstersen süreyi rota belirlesin.') }}</p>
 
                 {{-- The live thing: a route, priced in minutes with the app's own formula. --}}
                 <form class="sd-after mt-8 grid grid-cols-2 gap-3" style="--i: 2" data-route>
@@ -336,7 +336,7 @@
                     <a href="{{ $app['play_store'] }}" target="_blank" rel="noopener" class="press inline-block bg-canvas px-6 py-4 font-semibold text-ink hover:bg-accent hover:text-canvas">{{ __("Google Play'de aç") }}</a>
                     <a href="{{ $app['privacy_url'] }}" class="font-semibold underline decoration-canvas/40 underline-offset-4 transition-colors hover:decoration-current">{{ __('Gizlilik Politikası') }}</a>
                 </div>
-                <p class="sd-after mt-8 text-[15px]" style="--i: 5">{{ __('Gerçek havalimanları, gerçek mesafeler. Uygulamada 168 havalimanı var; süreyi rota belirler ya da sen seçersin.') }}</p>
+                <p class="sd-after mt-8 text-[15px]" style="--i: 5">{{ __('Gerçek havalimanları, gerçek mesafeler. Uygulamada 367 havalimanı var; süreyi sen seçersin ya da rota belirler.') }}</p>
                 <p class="sd-after mt-8 flex items-center justify-between gap-4 text-[15px] font-semibold" style="--i: 6">
                     <span class="flex items-center gap-2"><img src="{{ asset('images/apps/' . $app['icon']) }}" alt="" width="28" height="28" class="h-7 w-7">Skydesk</span>
                     <span>{{ __('Biniş kartı') }}</span>
@@ -350,7 +350,7 @@
         <div class="mx-auto grid max-w-6xl gap-10 px-6 lg:grid-cols-12 lg:gap-6">
             <div class="lg:col-span-5">
                 <h2 class="text-[clamp(2.5rem,4.4vw,4.25rem)] font-bold leading-none tracking-[-0.03em] text-ink">{{ __('Uçuş planı') }}</h2>
-                <p class="mt-6 max-w-[32ch] text-[17px] leading-relaxed text-ink">{{ __('Bir Skydesk seansı gerçek bir uçuş gibi üç parçadır. Sen yalnızca rotayı seçersin; gerisini uçak yapar.') }}</p>
+                <p class="mt-6 max-w-[32ch] text-[17px] leading-relaxed text-ink">{{ __('Bir Skydesk seansı gerçek bir uçuş gibi üç parçadır. Sen süreni ve şehrini seçersin; gerisini uçak yapar.') }}</p>
                 <p class="mt-4 max-w-[32ch] text-[17px] leading-relaxed text-ink">{{ __('Aşağıdaki plan, yukarıda seçtiğin rota için yazıldı.') }}</p>
             </div>
 
@@ -358,7 +358,7 @@
                 <p class="text-2xl font-bold">{{ __('Kalkış') }}</p>
                 <div class="sd-row mt-3"><span>{{ __('Rota') }}</span><span class="sd-dots"></span><span class="font-semibold" data-route-code>{{ $from[0] }} → {{ $to[0] }}</span></div>
                 <div class="sd-row mt-2"><span>{{ __('Uçuş süresi') }}</span><span class="sd-dots"></span><span class="font-semibold" data-min>{{ $fmtMin($routeMin) }}</span></div>
-                <div class="sd-row mt-2"><span>{{ __('Ya da hazır süre') }}</span><span class="sd-dots"></span><span class="font-semibold">25 · 50 · 90 {{ __('dk') }}</span></div>
+                <div class="sd-row mt-2"><span>{{ __('Ya da hazır süre') }}</span><span class="sd-dots"></span><span class="font-semibold">25 · 45 · 60 {{ __('dk') }}</span></div>
                 <div class="sd-row mt-2"><span>{{ __('Biniş kartı') }}</span><span class="sd-dots"></span><span class="font-semibold">{{ __('kalkış') }}</span></div>
 
                 <p class="mt-7 text-2xl font-bold">{{ __('Seyir') }}</p>
@@ -369,7 +369,7 @@
 
                 <p class="mt-7 text-2xl font-bold">{{ __('İniş') }}</p>
                 <div class="sd-row mt-3"><span>{{ __('Pasaport damgası') }}</span><span class="sd-dots"></span><span class="font-semibold" data-to-city>{{ $to[1] }}</span></div>
-                <div class="sd-row mt-2"><span>{{ __('Uçuş defterine') }}</span><span class="sd-dots"></span><span class="font-semibold" data-min>{{ $fmtMin($routeMin) }}</span></div>
+                <div class="sd-row mt-2"><span>{{ __('Seyir defterine') }}</span><span class="sd-dots"></span><span class="font-semibold" data-min>{{ $fmtMin($routeMin) }}</span></div>
                 <div class="sd-row mt-2"><span>{{ __('Küçük bir reklam') }}</span><span class="sd-dots"></span><span class="font-semibold">{{ __('iniş ekranında') }}</span></div>
 
                 <p class="-mx-6 mt-8 flex min-h-11 items-center bg-canvas px-6 text-[17px] font-semibold text-ink lg:-mx-8 lg:px-8" data-hold>{{ __('Elinde: :city damgası ve :min odak.', ['city' => $to[1], 'min' => $fmtMin($routeMin)]) }}</p>
@@ -397,7 +397,7 @@
                                     <img class="sd-poster absolute inset-0 h-full w-full object-cover object-bottom" src="{{ $pic('clouds-from-airplane-window-1-2016-08-poster.jpg') }}" alt="{{ __('Uçak kanadı bulutların üstünde') }}" width="1280" height="720" loading="lazy">
                                 </div>
                             @else
-                                <img src="{{ $screen($sheet['shot']) }}" alt="{{ __($sheet['alt']) }}" width="364" height="624" loading="lazy" class="mx-auto w-[min(100%,380px)] lg:mx-0 lg:h-[calc(86svh-72px)] lg:w-full lg:object-cover" style="object-position: {{ $sheet['focus'] }}">
+                                <img src="{{ $screen($sheet['shot']) }}" alt="{{ __($sheet['alt']) }}" width="584" height="{{ $sheet['height'] }}" loading="lazy" class="mx-auto w-[min(100%,380px)] lg:mx-0 lg:h-[calc(86svh-72px)] lg:w-full lg:object-cover" style="object-position: {{ $sheet['focus'] }}">
                             @endif
                         </div>
                     </div>
