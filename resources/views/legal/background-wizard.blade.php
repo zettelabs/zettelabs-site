@@ -10,7 +10,7 @@
             Privacy Policy
         </span>
         <h1 class="mt-5 text-3xl font-semibold text-ink md:text-4xl">Background Wizard Privacy Policy</h1>
-        <p class="mt-4 text-sm text-ink-dim">App: Background Wizard (background.erase.replace.change.blur.remove) · Developer: Zettelabs · Effective: 22 November 2026 · Applies to version 2.0 and later</p>
+        <p class="mt-4 text-sm text-ink-dim">App: Background Wizard (background.erase.replace.change.blur.remove) · Developer: Zettelabs · Effective: 1 January 2027 · Applies to version 2.0 and later</p>
 
         <p class="mt-8 text-ink-dim">This policy explains what information Background Wizard handles, why, and the choices you have. Background Wizard does not require an account and does not ask for your name, email address, phone number or contacts.</p>
 
@@ -50,7 +50,7 @@
                         <tr class="border-b border-line text-ink"><th class="p-2 font-semibold">Service</th><th class="p-2 font-semibold">Purpose</th><th class="p-2 font-semibold">Data it may collect</th></tr>
                     </thead>
                     <tbody class="[&_td]:border-b [&_td]:border-line [&_td]:p-2 [&_td]:align-top">
-                        <tr><td>Google AdMob</td><td>Showing ads (app open, interstitial, native and rewarded ads)</td><td>Advertising ID, IP address, device and app information, ad interactions</td></tr>
+                        <tr><td>Google AdMob</td><td>Showing ads (app open, interstitial, native and rewarded ads)</td><td>Advertising ID, IP address, device and app information, app and ad interactions, crash logs and performance diagnostics</td></tr>
                         <tr><td>Google User Messaging Platform</td><td>Asking for and storing your ad consent where required by law</td><td>Your consent choices, device information</td></tr>
                         <tr><td>Google ML Kit (subject segmentation)</td><td>Finding the subject in your photo, on your device</td><td>The model runs on your device; Google Play services may download the model and collect usage and diagnostic information about the API. Your photos are not sent.</td></tr>
                         <tr><td>Firebase Analytics</td><td>Understanding how the app is used (for example, which tools are opened, or whether a Pro purchase was started and completed) so we can improve it</td><td>App usage events, app instance ID, device and app information, approximate location derived from IP</td></tr>

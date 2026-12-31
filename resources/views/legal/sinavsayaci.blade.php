@@ -11,7 +11,7 @@
             Gizlilik Politikası
         </span>
         <h1 class="mt-5 text-3xl font-semibold text-ink md:text-4xl">Sınav Sayacı Gizlilik Politikası</h1>
-        <p class="mt-4 text-sm text-ink-dim">Uygulama: Sınav Sayacı (com.sayac.sinav.yks.lgs.kpss) · Geliştirici: Zettelabs · Yürürlük: 11 Kasım 2026 · 0.1.0 ve sonrası sürümler için geçerlidir</p>
+        <p class="mt-4 text-sm text-ink-dim">Uygulama: Sınav Sayacı (com.sayac.sinav.yks.lgs.kpss) · Geliştirici: Zettelabs · Yürürlük: 1 Ocak 2027 · 0.1.0 ve sonrası sürümler için geçerlidir</p>
 
         <p class="mt-8 text-ink-dim">Bu politika, Sınav Sayacı'nın hangi bilgileri işlediğini, neden işlediğini ve elinizdeki seçenekleri açıklar. Uygulama hesap gerektirmez; adınızı, e-posta adresinizi, telefon numaranızı veya rehberinizi istemez.</p>
 
@@ -36,7 +36,7 @@
 <p class="mt-3 text-ink-dim">Sınav Sayacı ücretsizdir ve reklamlarla desteklenir. Widget'larda reklam yoktur. Aşağıdaki Google hizmetleri cihazınızdan otomatik olarak bilgi toplayabilir:</p>
 <div class="mt-3 overflow-x-auto"><table class="w-full border-collapse text-left text-sm text-ink-dim">
 <thead><tr class="border-b border-line text-ink"><th class="p-2 font-semibold">Hizmet</th><th class="p-2 font-semibold">Amaç</th><th class="p-2 font-semibold">Toplanabilecek veriler</th></tr></thead><tbody class="[&_td]:border-b [&_td]:border-line [&_td]:p-2 [&_td]:align-top">
-<tr><td>Google AdMob</td><td>Reklam gösterme (banner, tam ekran, ödüllü ve yerel reklamlar)</td><td>Reklam kimliği, IP adresi, cihaz ve uygulama bilgileri, reklam etkileşimleri</td></tr>
+<tr><td>Google AdMob</td><td>Reklam gösterme (banner, tam ekran, ödüllü ve yerel reklamlar)</td><td>Reklam kimliği, IP adresi, cihaz ve uygulama bilgileri, uygulama ve reklam etkileşimleri, çökme kayıtları ve performans teşhis verileri</td></tr>
 <tr><td>Google User Messaging Platform</td><td>Gereken bölgelerde reklam onayınızı almak ve saklamak</td><td>Onay tercihleriniz, cihaz bilgileri</td></tr>
 <tr><td>Firebase Analytics</td><td>Uygulamanın nasıl kullanıldığını anlamak</td><td>Kullanım olayları, uygulama örnek kimliği, cihaz ve uygulama bilgileri, IP'den türetilen yaklaşık konum</td></tr>
 <tr><td>Firebase Crashlytics</td><td>Çökmeleri teşhis etmek</td><td>Çökme kayıtları, çökme anındaki cihaz durumu, uygulama örnek kimliği</td></tr>

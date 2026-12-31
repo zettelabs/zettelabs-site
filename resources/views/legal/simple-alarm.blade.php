@@ -10,7 +10,7 @@
             Privacy Policy
         </span>
         <h1 class="mt-5 text-3xl font-semibold text-ink md:text-4xl">Simple Alarm Privacy Policy</h1>
-        <p class="mt-4 text-sm text-ink-dim">App: Simple Alarm (com.alarm.simple.clock) · Developer: Zettelabs · Effective: 22 November 2026</p>
+        <p class="mt-4 text-sm text-ink-dim">App: Simple Alarm (com.alarm.simple.clock) · Developer: Zettelabs · Effective: 1 January 2027</p>
 
         <p class="mt-8 text-ink-dim">This policy explains what information Simple Alarm handles, why, and the choices you have. Simple Alarm does not require an account and does not ask for your name, email address, phone number or contacts.</p>
 
@@ -40,7 +40,7 @@
             <p class="mt-3 text-ink-dim">Simple Alarm is free and supported by ads. An optional one-time purchase, Simple Alarm Pro, removes all ads. The app uses the following Google services, which may collect information automatically from your device:</p>
             <div class="mt-3 overflow-x-auto"><table class="w-full border-collapse text-left text-sm text-ink-dim">
             <thead><tr class="border-b border-line text-ink"><th class="p-2 font-semibold">Service</th><th class="p-2 font-semibold">Purpose</th><th class="p-2 font-semibold">Data it may collect</th></tr></thead><tbody class="[&_td]:border-b [&_td]:border-line [&_td]:p-2 [&_td]:align-top">
-            <tr><td>Google AdMob</td><td>Showing ads (banner, interstitial and app open ads)</td><td>Advertising ID, IP address, device and app information, ad interactions</td></tr>
+            <tr><td>Google AdMob</td><td>Showing ads (banner, interstitial and app open ads)</td><td>Advertising ID, IP address, device and app information, app and ad interactions, crash logs and performance diagnostics</td></tr>
             <tr><td>Google User Messaging Platform</td><td>Asking for and storing your ad consent where required by law</td><td>Your consent choices, device information</td></tr>
             <tr><td>Firebase Analytics</td><td>Understanding how the app is used (for example, which screens are opened) so we can improve it</td><td>App usage events, app instance ID, device and app information, approximate location derived from IP</td></tr>
             <tr><td>Firebase Crashlytics</td><td>Diagnosing crashes</td><td>Crash logs, device state at the time of the crash, app instance ID</td></tr>

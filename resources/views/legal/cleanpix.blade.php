@@ -36,7 +36,7 @@
             <p class="mt-3 text-ink-dim">CleanPix is free and supported by ads. It uses the following Google services, which may collect information automatically from your device:</p>
             <div class="mt-3 overflow-x-auto"><table class="w-full border-collapse text-left text-sm text-ink-dim">
             <thead><tr class="border-b border-line text-ink"><th class="p-2 font-semibold">Service</th><th class="p-2 font-semibold">Purpose</th><th class="p-2 font-semibold">Data it may collect</th></tr></thead><tbody class="[&_td]:border-b [&_td]:border-line [&_td]:p-2 [&_td]:align-top">
-            <tr><td>Google AdMob</td><td>Showing ads (native, interstitial, app open and rewarded ads)</td><td>Advertising ID, IP address, device and app information, ad interactions</td></tr>
+            <tr><td>Google AdMob</td><td>Showing ads (native, interstitial, app open and rewarded ads)</td><td>Advertising ID, IP address, device and app information, app and ad interactions, crash logs and performance diagnostics</td></tr>
             <tr><td>Google User Messaging Platform</td><td>Asking for and storing your ad consent where required by law</td><td>Your consent choices, device information</td></tr>
             <tr><td>Firebase Analytics</td><td>Understanding how the app is used (for example, which screens are opened and whether a scan is started) so we can improve it</td><td>App usage events, app instance ID, device and app information, approximate location derived from IP</td></tr>
             <tr><td>Firebase Crashlytics</td><td>Diagnosing crashes</td><td>Crash logs, device state at the time of the crash, app instance ID</td></tr>

@@ -11,7 +11,7 @@
             Privacy Policy
         </span>
         <h1 class="mt-5 text-3xl font-semibold text-ink md:text-4xl">Skydesk Privacy Policy</h1>
-        <p class="mt-4 text-sm text-ink-dim">App: Skydesk (com.zettelabs.skydesk) · Developer: Zettelabs · Effective: 26 December 2026 · Applies to version 0.1.0 and later</p>
+        <p class="mt-4 text-sm text-ink-dim">App: Skydesk (com.zettelabs.skydesk) · Developer: Zettelabs · Effective: 1 January 2027 · Applies to version 0.1.0 and later</p>
 
         <p class="mt-8 text-ink-dim">This policy explains what information Skydesk handles, why, and the choices you have. Skydesk does not require an account and does not ask for your name, email address, phone number, contacts or location.</p>
 
@@ -38,7 +38,7 @@
             <p class="mt-3 text-ink-dim">Skydesk is free and supported by ads. There are no ads during a flight. It uses the following Google services, which may collect information automatically from your device:</p>
             <div class="mt-3 overflow-x-auto"><table class="w-full border-collapse text-left text-sm text-ink-dim">
             <thead><tr class="border-b border-line text-ink"><th class="p-2 font-semibold">Service</th><th class="p-2 font-semibold">Purpose</th><th class="p-2 font-semibold">Data it may collect</th></tr></thead><tbody class="[&_td]:border-b [&_td]:border-line [&_td]:p-2 [&_td]:align-top">
-            <tr><td>Google AdMob</td><td>Showing ads (native and interstitial ads after landing, and an optional rewarded ad)</td><td>Advertising ID, IP address, device and app information, ad interactions</td></tr>
+            <tr><td>Google AdMob</td><td>Showing ads (native and interstitial ads after landing, and an optional rewarded ad)</td><td>Advertising ID, IP address, device and app information, app and ad interactions, crash logs and performance diagnostics</td></tr>
             <tr><td>Google User Messaging Platform</td><td>Asking for and storing your ad consent where required by law</td><td>Your consent choices, device information</td></tr>
             <tr><td>Firebase Analytics</td><td>Understanding how the app is used so we can improve it</td><td>App usage events, including the planned and actual length of a focus session, whether it was finished or ended early, and your day streak when a reminder is shown (never the cities or your session tag); app instance ID, device and app information, approximate location derived from IP</td></tr>
             <tr><td>Firebase Crashlytics</td><td>Diagnosing crashes</td><td>Crash logs, device state at the time of the crash, app instance ID</td></tr>
