@@ -48,13 +48,14 @@
 
     $faq = [
         'Countdown Widget ücretli mi?' => 'Hayır, ücretsizdir. Uygulamaya geri döndüğünde reklam görürsün; ek renkleri ve fotoğraf arka planını açmak için izlemeyi seçebileceğin isteğe bağlı reklamlar da var. Widget\'ta asla reklam yoktur. Tek seferlik Pro satın alımı tüm reklamları kaldırır.',
-        'Widget\'ı nasıl eklerim?' => '+ düğmesine dokun, şablon seç ya da sıfırdan başla; tarihi ve rengi seç. Sonra ana ekrana uzun bas, Countdown Widget\'ı ekle ve sayacını seç.',
+        'Widget\'ı nasıl eklerim?' => 'Durak ekle düğmesine dokun, neyi beklediğini seç, günü seç ve durağı bırak. Renk, fotoğraf ve hatırlatmalar Düzenle\'de. Sonra ana ekrana uzun bas, Geri Sayım Widget\'ını ekle ve sayacını seç.',
+        'Yaşayan küre nedir?' => 'Geri sayımını içine koyduğun cam bir küre: her etkinlik için ağaç, düğün için gelin ve damat, doğum günü için pasta ve balonlar. Gün yaklaştıkça sahne büyür. 2x2 ve 4x2 widget\'larda görünür; çoğu telefonda uygulamada 3D olarak çevirip sallayabilirsin. Ücretsizdir; her küre, onunla bir geri sayım kaydettiğinde bir kez iner.',
         'Tarih geçince ne olur?' => 'Sayaç durmaz: o günden itibaren kaç gün geçtiğini sayar. "Her yıl tekrar" açıksa bir sonraki yıla geçer.',
         'Hatırlatmalar ne zaman gelir?' => '100, 30, 7 ve 1 gün kala ve o gün. "Kaç gün oldu" sayaçlarında 7, 30, 100 ve 365. günde. Pro ile tarihten istediğin kadar gün önce ek bir hatırlatma da kurabilirsin.',
         'Pro neler açar?' => 'Widget stilleri (Cam, Duvar kağıdı ve Neon; Klasik ücretsiz kalır), widget\'ta yüzde olarak ilerleme, tarihten belirli gün önce ek hatırlatma ve sıradaki 3 sayacını gösteren widget. Bir reklam izleyerek 24 saatliğine dene ya da tek seferlik Pro satın alımıyla kalıcı olarak aç.',
         'Kaç sayaç ekleyebilirim?' => 'Sınırsız. Her sayacın kendi rengi ve hatırlatma ayarı olur.',
         'Fotoğraf arka planı nasıl açılır?' => 'Renk seçiminde ► işaretli bir seçeneğe dokun ve bir reklam izle; o renk ya da fotoğraf arka planı kalıcı olarak açılır.',
-        'Hesap açmam gerekiyor mu?' => 'Hayır. Hesap açmak ya da üye olmak yok; uygulama internetsiz çalışır ve sayaçların yalnızca cihazında kalır.',
+        'Hesap açmam gerekiyor mu?' => 'Hayır. Hesap açmak ya da üye olmak yok. Uygulama internetsiz çalışır; yalnız yaşayan küre bir kez indirilir. Sayaçların cihazında kalır.',
     ];
 @endphp
 
@@ -456,7 +457,7 @@
 
                 <div class="mt-16 lg:mt-[40vh]" data-reveal>
                     <p class="text-2xl font-semibold leading-tight">{{ __('Şablon seç, tarihi gir.') }}</p>
-                    <p class="mt-3 max-w-[44ch] text-[17px] leading-relaxed">{{ __('Fotoğraflı şablonlar: düğün, tatil, doğum günü, bebek, terhis, yıl dönümü, emeklilik ve "kaç gün oldu"; en üstte Noel ve yılbaşı kartı. Ya da sıfırdan başla.') }}</p>
+                    <p class="mt-3 max-w-[44ch] text-[17px] leading-relaxed">{{ __('Düğün, tatil, doğum günü, sınav, mezuniyet, bebek, terhis, yıl dönümü, emeklilik ya da "kaç gün oldu": neyi beklediğini seç. Noel ve yılbaşı gibi günlerin tarihi hazır gelir.') }}</p>
                     <fieldset class="mt-5 flex flex-wrap gap-2">
                         <legend class="sr-only">{{ __('Şablon') }}</legend>
                         @foreach ($templates as $key => $t)
@@ -505,17 +506,19 @@
     <section class="cw-chapter flex flex-col justify-center py-24 text-white lg:py-32" style="background: var(--cw-mint)">
         <div class="mx-auto w-full max-w-6xl px-6">
             <h2 class="cw-h2 font-bold">{{ __('Uygulamanın içi') }}</h2>
-            <div class="mt-12 grid grid-cols-2 gap-3 lg:grid-cols-4 lg:gap-4">
+            <div class="mt-12 grid grid-cols-2 gap-3 lg:grid-cols-3 lg:gap-4">
                 @foreach ([
-                    1 => 'Şablon galerisi: Noel kartında Ana ekrana ekle düğmesi, altında yılbaşı, düğün, tatil ve doğum günü',
-                    2 => 'Sayaç listesi: sıradaki Noel 20, emeklilik 94, düğün 212, tatil 233 gün kaldı',
-                    3 => 'Widget stilleri: Klasik, Cam, Duvar kağıdı ve Neon',
-                    4 => 'Resim olarak paylaşılan bir sayaç: düğüne 212 gün kaldı',
+                    1 => '3D yol: kar altında 2027 yolu, kenarında doğum günü pastası ve 6 gün kaldı etiketi',
+                    2 => 'Durak ekleme: sıcak hava balonu doğum günü pastasını yola bırakıyor, altta 30 gün kaldı',
+                    3 => 'Yaşayan küre: cam kürede gelin ve damat, düğüne 96 gün kaldı',
+                    4 => 'Sayaç listesi: doğum günü 9, tatil 38, düğün 96, bebeğin doğumu 150 gün kaldı',
+                    5 => 'Widget stilleri: Klasik, Cam, Duvar kağıdı ve Neon',
+                    6 => 'Resim olarak paylaşılan bir sayaç: doğum gününe 9 gün kaldı',
                 ] as $n => $alt)
-                    <img src="{{ $screen($n) }}" alt="{{ __($alt) }}" width="364" height="624" loading="lazy" class="w-full rounded-[22px]" data-reveal>
+                    <img src="{{ $screen($n) }}" alt="{{ __($alt) }}" width="728" height="1248" loading="lazy" class="w-full rounded-[22px]" data-reveal>
                 @endforeach
             </div>
-            <p class="mt-8 max-w-[60ch] text-[17px] leading-relaxed">{{ __('Şablonlar, liste, widget stilleri ve paylaşım. Hesap yok, internet gerekmez; sayaçların telefonunda kalır.') }}</p>
+            <p class="mt-8 max-w-[60ch] text-[17px] leading-relaxed">{{ __('Yılın 3D bir yol, her geri sayım kenarında bir durak. Yeni durakları balon getirir; istersen bir dokunuşla listeye geçersin. Yaşayan küredeki sahne gün yaklaştıkça büyür.') }}</p>
         </div>
     </section>
 
